@@ -18,13 +18,13 @@
       system = "x86_64-linux";
       modules = [
         nixos-wsl.nixosModules.default
-        ./configuration.nix
+        ./hosts/wsl
         home-manager.nixosModules.home-manager
         {
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
           home-manager.backupFileExtension = "backup";   # 既存ファイルとの衝突時の保険
-          home-manager.users.quiet = import ./home.nix;
+          home-manager.users.quiet = import ./home;
         }
       ];
     };
