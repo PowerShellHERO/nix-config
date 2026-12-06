@@ -46,6 +46,12 @@
     uv
     nodejs
 
+    rustc
+    cargo
+    rust-analyzer
+    clippy
+    rustfmt
+
     chezmoi
     # # Adds the 'hello' command to your environment. It prints a friendly
     # # "Hello, world!" when run.
