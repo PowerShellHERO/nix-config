@@ -5,31 +5,13 @@
 # NixOS-WSL specific options are documented on the NixOS-WSL repository:
 # https://github.com/nix-community/NixOS-WSL
 
-{ config, lib, pkgs, ... }:
+{ ... }:
 
 {
-  imports = [
-  ];
+  imports = [ ../../modules/common.nix ];
 
   wsl.enable = true;
   wsl.defaultUser = "quiet";   # UserName
-
-  users.users.quiet = {
-    isNormalUser = true;
-    extraGroups = [ "wheel" ];
-  };
-
-  programs.zsh.enable = true;
-  users.users.quiet.shell = pkgs.zsh;
-
-  environment.systemPackages = with pkgs; [
-    git
-    vim
-  ];
-
-  programs.nix-ld.enable = true;   # 動的リンクのバイナリを動かす保険
-
-  nix.settings.experimental-features = lib.mkDefault [ "nix-command" "flakes" ];
 
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
