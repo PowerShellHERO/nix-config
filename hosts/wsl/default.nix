@@ -11,8 +11,6 @@
   imports = [
   ];
 
-  # 既存の imports や system.stateVersion はそのまま残す
-
   wsl.enable = true;
   wsl.defaultUser = "quiet";   # UserName
 
@@ -21,18 +19,16 @@
     extraGroups = [ "wheel" ];
   };
 
-
   programs.zsh.enable = true;
   users.users.quiet.shell = pkgs.zsh;
 
   environment.systemPackages = with pkgs; [
     git
     vim
-    # wl-clipboard
   ];
 
-  programs.nix-ld.enable = true;   # 動的リンクのバイナリを動かす保険 
- 
+  programs.nix-ld.enable = true;   # 動的リンクのバイナリを動かす保険
+
   nix.settings.experimental-features = lib.mkDefault [ "nix-command" "flakes" ];
 
   # This value determines the NixOS release from which the default
