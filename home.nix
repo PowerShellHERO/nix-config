@@ -22,6 +22,7 @@
     starship
 
     git
+    gh
     tmux
     fzf
     fd
