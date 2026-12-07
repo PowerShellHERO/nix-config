@@ -1,7 +1,10 @@
 { ... }:
 
 {
-  imports = [ ../../modules/common.nix ];
+    imports = [
+      ../../modules/common.nix
+      ./disko.nix
+    ];
 
   networking.hostName = "hyperv";
 
@@ -10,7 +13,7 @@
 
   # 仮置き。VM 上で nixos-generate-config を実行したら、
   # 生成された hardware-configuration.nix を import してここは消す
-  fileSystems."/" = { device = "/dev/disk/by-label/nixos"; fsType = "ext4"; };
+  # fileSystems."/" = { device = "/dev/disk/by-label/nixos"; fsType = "ext4"; };
 
   virtualisation.hypervGuest.enable = true;   # オプション名は NixOS Options Search で確認
 
