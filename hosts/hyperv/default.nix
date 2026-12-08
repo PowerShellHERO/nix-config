@@ -4,12 +4,14 @@
     imports = [
       ../../modules/common.nix
       ./disko.nix
+      ./hardware-configuration.nix
     ];
 
   networking.hostName = "hyperv";
 
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
+  boot.initrd.availableKernelModules = [ "hv_vmbus" "hv_storvsc" ];
 
   # 仮置き。VM 上で nixos-generate-config を実行したら、
   # 生成された hardware-configuration.nix を import してここは消す
