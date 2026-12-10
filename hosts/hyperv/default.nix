@@ -1,11 +1,12 @@
 { ... }:
 
 {
-    imports = [
+  imports = [
       ../../modules/common.nix
       ./disko.nix
       ./hardware-configuration.nix
-    ];
+      ../../modules/ssh-on-demand.nix
+  ];
 
   networking.hostName = "hyperv";
 

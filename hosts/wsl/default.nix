@@ -8,7 +8,10 @@
 { ... }:
 
 {
-  imports = [ ../../modules/common.nix ];
+  imports = [
+    ../../modules/common.nix
+    ../../modules/ssh-on-demand.nix
+  ];
 
   wsl.enable = true;
   wsl.defaultUser = "quiet";   # UserName
