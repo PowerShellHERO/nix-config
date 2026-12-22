@@ -41,7 +41,16 @@
           ./hosts/hyperv
         ] ++ commonModules;
       };
+
+      nixosConfigurations.desktop = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        modules = [
+          disko.nixosModules.disko
+          ./hosts/desktop
+        ] ++ commonModules;
+      };
     };
+
     /* Host を増やす時は
       ホスト固有のモジュールを書いて ++ commonModules;
     */
