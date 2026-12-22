@@ -7,6 +7,12 @@
 　Install 前に Build を評価できるか確認
 
 
+## やること
+
+*   dry-run の確認
+*   ./hosts/desktop/default.nix
+	*   stateVersion を ISO に合わせる
+
 ## Install
 
 	git clone https://github.com/PowerShellHERO/nix-config
