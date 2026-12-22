@@ -8,6 +8,7 @@
     noto-fonts-cjk-sans
     noto-fonts-cjk-serif
     noto-fonts-color-emoji
+    (pkgs.callPackage ../packages/klee-one {})
   ];
 
   i18n.inputMethod = {
