@@ -1,6 +1,10 @@
 { config, pkgs, ... }:
 
 {
+  services.keyd = {
+    enable = true;
+  };
+
   # services.keyd = {
   #   enable = true;
 
