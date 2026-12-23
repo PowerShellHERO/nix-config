@@ -94,7 +94,7 @@ ls -l /dev/disk/by-id/
 　ssh 外から
 
 ```sh
-scp -r C:\Users\quiet\Desktop\nix-conifg\font quiet@<ip>:/home/quiet/nix-config/fonts
+scp -r C:\Users\quiet\Desktop\nix-config\fonts quiet@<ip>:/home/quiet/nix-config/fonts
 ```
 
 
