@@ -88,3 +88,29 @@ ls -l /dev/disk/by-id/
 
 	bash install.sh hyperv scsi-3600224801a30edc3095ebb6bb209ac5c
 
+
+## fonts の テスト
+
+　ssh 外から
+
+```sh
+scp -r C:\Users\quiet\Desktop\nix-conifg\font quiet@<ip>:/home/quiet/nix-config/fonts
+```
+
+
+## chezmoi のテスト
+
+*   chezmoi の ~/.config/chezmoi のコピーが必要
+*   chmod 600 ~/.config/chezmoi/key.txt
+
+```sh
+pkill fcitx5
+chezmoi init --apply https://github.com/PowerShellHERO/dotfiles.git
+```
+
+## mozc のテスト
+
+　chezmoi 後，反映には reboot が必要。
+
+　fcitx5 本体の設定もまだなので，手動で。（IME切り替えの keymap のみ）
+
