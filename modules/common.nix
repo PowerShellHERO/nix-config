@@ -3,7 +3,11 @@
 {
   users.users.quiet = {
     isNormalUser = true;
-    extraGroups = [ "wheel" ];
+    extraGroups = [
+        "wheel"
+        "networkmanager"
+        "keyd"
+    ];
     shell = pkgs.zsh;
   };
 

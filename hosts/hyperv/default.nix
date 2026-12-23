@@ -9,7 +9,6 @@
       ../../modules/desktop.nix
       ../../modules/japanese.nix
       ../../modules/keyboard.nix
-      ../../modules/user.nix
   ];
 
   networking.hostName = "hyperv";
