@@ -9,6 +9,7 @@
     noto-fonts-cjk-serif
     noto-fonts-color-emoji
     (pkgs.callPackage ../packages/klee-one {})
+    (pkgs.callPackage ../packages/my-fonts {})
   ];
 
   i18n.inputMethod = {
