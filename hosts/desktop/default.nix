@@ -8,6 +8,10 @@
         ../../modules/common.nix
         ./disko.nix
         ./hardware-configuration.nix
+        ../../modules/desktop.nix
+        ../../modules/japanese.nix
+        ../../modules/keyboard.nix
+        ../../modules/user.nix
     ];
 
     networking.hostName = "desktop";

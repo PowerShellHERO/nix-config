@@ -9,6 +9,7 @@
       ../../modules/desktop.nix
       ../../modules/japanese.nix
       ../../modules/keyboard.nix
+      ../../modules/user.nix
   ];
 
   networking.hostName = "hyperv";
@@ -24,7 +25,7 @@
   virtualisation.hypervGuest.enable = true;   # オプション名は NixOS Options Search で確認
 
   # 試験用。ログイン用の仮パスワード
-  users.users.quiet.initialPassword = "changeme";
+  # users.users.quiet.initialPassword = "changeme";
 
   system.stateVersion = "26.11";   # 仮置き。実際のインストール時に生成される値で置き換える
 }
