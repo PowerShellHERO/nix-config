@@ -26,5 +26,9 @@
   # 試験用。ログイン用の仮パスワード
   # users.users.quiet.initialPassword = "changeme";
 
+  home-manager.users.quiet.imports = [ ../../home/gui.nix ];
+
+  nixpkgs.config.allowUnfree = true;   # google-chrome が unfree のため
+
   system.stateVersion = "26.11";   # 仮置き。実際のインストール時に生成される値で置き換える
 }
