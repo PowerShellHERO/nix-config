@@ -26,6 +26,10 @@
     # Windows と時刻を合わせる
     time.hardwareClockInLocalTime = true;
 
+    home-manager.users.quiet.imports = [ ../../home/gui.nix ];
+
+    nixpkgs.config.allowUnfree = true;   # google-chrome が unfree のため
+
     # ライブ環境の `nixos-version` の major.minor に合わせる
     system.stateVersion = "26.11";
 }
