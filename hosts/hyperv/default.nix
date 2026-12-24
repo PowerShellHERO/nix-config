@@ -6,7 +6,7 @@
       ./disko.nix
       ./hardware-configuration.nix
       ../../modules/ssh-on-demand.nix
-      ../../modules/desktop.nix
+      ../../modules/xfce.nix
       ../../modules/japanese.nix
       ../../modules/keyboard.nix
   ];
