@@ -6,6 +6,7 @@
 
 　Install 前に Build を評価できるか確認
 
+*   ventoy に ISO と memo
 
 ## やること
 
@@ -23,6 +24,13 @@ git clone https://github.com/PowerShellHERO/nix-config/ /root/nix-config
 cd nix-config
 ```
 
+```sh
+# USB のパーティションを探す。 例
+lsblk -f
+sudo mkdir -p /mnt/ventoy
+# sudo mount <dev/path> /mnt/ventoy
+sudo mount /dev/sdb1 /mnt/ventoy
+```
 
 ## Install
 
