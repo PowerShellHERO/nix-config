@@ -13,7 +13,20 @@
 *   ./hosts/desktop/default.nix
 	*   stateVersion を ISO に合わせる
 
+## preInstall
+
+```sh
+# 独自の root 用 minimal config
+curl -fsSL https://raw.githubusercontent.com/PowerShellHERO/dotfiles/main/minimal.sh | bash
+nix-shell -p git
+git clone https://github.com/PowerShellHERO/nix-config/ /root/nix-config
+cd nix-config
+```
+
+
 ## Install
+
+	sudo -i
 
 	git clone https://github.com/PowerShellHERO/nix-config
 
@@ -30,6 +43,10 @@
 	git add -A
 	nixos-install --flake .#desktop
 
+	bash install.sh desktop <id>
+	bash install.sh desktop Predator
+
+
 　再起動前
 
 	git push
@@ -37,4 +54,5 @@
 
 　再起動 -> BIOS or (F11) -> Linux Boot Manager
 
+	reboot
 
