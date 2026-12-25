@@ -11,6 +11,7 @@
         ../../modules/xfce.nix
         ../../modules/japanese.nix
         ../../modules/keyboard.nix
+        ../../modules/nvidia.nix
     ];
 
     networking.hostName = "desktop";
