@@ -10,6 +10,13 @@
       settings.main = {
         n = "j";
         j = "n";
+        t = "f";
+        f = "t";
+      };
+
+      settings.control = {
+        space = "S-space";
+        # d = "S-backspace";
       };
     };
   };
