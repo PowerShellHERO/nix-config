@@ -9,9 +9,11 @@
         ./disko.nix
         ./hardware-configuration.nix
         ../../modules/xfce.nix
+        ../../modules/sway.nix
         ../../modules/japanese.nix
         ../../modules/keyboard.nix
         ../../modules/nvidia.nix
+
     ];
 
     networking.hostName = "desktop";
